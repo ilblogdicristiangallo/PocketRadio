@@ -1,0 +1,94 @@
+PocketRadio – Privacy Policy
+
+Last updated: 8 December 2026
+
+PocketRadio ("the app") is developed by Cristian Gallo (IT9FXF).
+Contact: ilblogdicristiangallo@gmail.com
+
+This policy explains what data the app uses, where it goes, and the choices you have.
+
+
+1. SUMMARY
+
+- The app has no user accounts of its own, no advertising and no analytics or tracking.
+- The developer does not run any server for the app and does not receive your data.
+- Data leaves your phone only to reach the reflector servers, dashboards and lookup services that you configure yourself.
+
+
+2. DATA STORED ON YOUR PHONE
+
+The app stores the following data only on your device:
+
+- Server profiles: name, address, ports, callsign, talkgroup lists and preferences.
+- Reflector passwords, dashboard logins and HamQTH / QRZ.com logins. These are stored encrypted with the Android Keystore.
+- App settings (audio, PTT, display, scanner, GPS options, language, theme).
+- Your personal name book (names you assign to callsigns), an optional DMR ID list that you import yourself (for example a user.csv file from radioid.net), and a cache of names found online (kept up to 30 days).
+- Diagnostic logs, only if you turn them on. Logs never contain passwords.
+
+You can delete this data at any time by clearing the app's data in Android settings or by uninstalling the app.
+
+
+3. DATA SENT TO SERVERS YOU CHOOSE
+
+To work as a radio, the app connects to the SvxLink / SvxReflector servers that you add. These servers are run by third parties (usually radio club or repeater operators), not by the developer. The app sends them:
+
+- Your callsign and the reflector password, to log in.
+- Your voice audio, only while you transmit (PTT or VOX).
+- The talkgroups you select or monitor.
+- Basic technical information about the app (name, version, platform).
+- Your name, only if you enter it in the app.
+- Your GPS position, only if you turn it on for that server (see section 5).
+
+The connection uses encryption (TLS and encrypted audio) when the server supports it. What each server does with this data is governed by that server's operator.
+
+The app also receives from the server the audio and callsigns of other users, as is normal in amateur radio. Amateur radio transmissions are not private.
+
+
+4. NAME LOOKUP SERVICES (OPTIONAL)
+
+If you turn on "Look up names online" and enter your own account, the app sends the callsign of the person who is talking to:
+
+- HamQTH (www.hamqth.com), or
+- QRZ.com (xmldata.qrz.com),
+
+to show their name, city, locator, flag and photo. Your login for that service is sent only to that service. These services have their own privacy policies.
+
+
+5. LOCATION
+
+Location is used only if you turn it on for a server:
+
+- "API address" mode: your position is sent to the address you enter (for example a dashboard service), at the interval you choose.
+- "Standard SvxLink" mode: your position is added to your node information when you connect, and shown on the reflector's dashboards.
+
+The app uses location only while it is running and only for these purposes. You can turn it off at any time in the server settings.
+
+
+6. PERMISSIONS
+
+- Microphone: to transmit your voice.
+- Location: only for the optional GPS position (section 5).
+- Notifications and foreground service: to keep the radio connected and audible with the screen off.
+- Battery optimisation exemption (optional): so Android does not disconnect the radio in standby.
+- Internet: to connect to servers and lookup services.
+- Accessibility service (only in the PoC edition, only if you enable it): to read the PTT key of PoC radios and the volume key while the screen is off. It does not read screen content or what you type.
+
+
+7. SHARING AND SALE
+
+The developer does not sell, rent or share your data. The app contains no third-party advertising or analytics libraries.
+
+
+8. CHILDREN
+
+The app is intended for licensed radio amateurs and is not directed at children under 13.
+
+
+9. CHANGES
+
+This policy may be updated. The date at the top shows the latest version.
+
+
+10. CONTACT
+
+For questions or requests about privacy: ilblogdicristiangallo@gmail.com
