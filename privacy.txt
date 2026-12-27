@@ -43,6 +43,8 @@ To work as a radio, the app connects to the SvxLink / SvxReflector servers that 
 - Basic technical information about the app (name, version, platform).
 - Your name, only if you enter it in the app.
 - Your GPS position, only if you turn it on for that server (see section 5).
+- When you open the app, close it or press DISCONNECT, only in "API address" mode with an SVX Live dashboard (see section 5).
+- If you saved a position password for an SVX Live dashboard: your callsign and the talkgroup you select, to know whether you are admitted to it and which stations are in the restricted talkgroups you can access.
 
 The connection uses encryption (TLS and encrypted audio) when the server supports it. Some servers do not support it: in that case data can travel without encryption. What each server does with this data is governed by that server's operator.
 
@@ -71,9 +73,11 @@ Location in the background: while position sharing is on and the radio is runnin
 
 In "API address" mode the following data is sent together with the position, so that the other operators can see whether your radio is working: callsign, talkgroup, time, speed, direction, altitude, accuracy, battery level and temperature, network type, mobile operator, signal strength, Wi-Fi network name, phone model, Android version, app version, volume, audio output and connection quality.
 
-Who can see your position, and for how long it is kept, depends on the operator of the server you chose. The developer does not receive it. If the address you enter starts with http:// instead of https://, the data travels without encryption.
+In "API address" mode, if the server uses an SVX Live dashboard, the app also tells it when you open the app, close it or press DISCONNECT. Only your callsign, the event and the time are sent, without your position. This gives a more accurate history, for example to tell a closed app from a lost connection. It does not happen in "Standard SvxLink" mode or when position sharing is off.
 
-You can turn position sharing off at any time in the server settings.
+Who can see your position and this information, and for how long it is kept, depends on the operator of the server you chose. The developer does not receive it. If the address you enter starts with http:// instead of https://, the data travels without encryption.
+
+You can turn position sharing off at any time in the server settings. This also stops the messages about opening and closing the app.
 
 
 6. PRO AND EXPERT LICENCES
